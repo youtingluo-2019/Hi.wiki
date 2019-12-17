@@ -12,3 +12,4 @@ Welcome to the Hi wiki!
 
 注意：邮件内容包括所在产品名称，所需平台（Android/ios），可参考邮件形式如下图：
 
+![](https://i.pinimg.com/originals/7c/75/14/7c7514de53d62fd6decc51fcf402ce74.jpg)
