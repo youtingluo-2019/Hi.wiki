@@ -19,7 +19,7 @@ Welcome to the Hi wiki!
 # 2. 新项目开通与运营相关
 ## 2.1 Android如何使研发能正常打点
 ### 
-1）开通firebase后，在Project Settings 中下载google—services.json，给到程序
+1）开通firebase后，在Project Settings 中输入包名-下载google—services.json，给到程序
 
 2）Facebook 开启项目后，需在界面配置开启Analytics，否则打点不会生效
 
