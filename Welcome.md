@@ -14,19 +14,24 @@
 ![](https://i.pinimg.com/originals/03/46/17/03461728e4d7733f5b89672234cd9f8a.jpg)
 https://docs.google.com/spreadsheets/d/1AfZ1tIYTuIkHEXyqWmGcubidjbYYWK1at1P23ngJyu0/edit#gid=0
 
-## 3.运营需配合研发完成
-## 1) Firebase - Jason文件
+## 3.开通各分析平台流程
+## 1) Firebase -由PM向团团申请后，向杜静申请授权
 ### 开通firebase后，点击项目设置
 ![](https://i.pinimg.com/originals/64/0a/30/640a3029ea610c94b8db9d13d926821b.jpg)
-输入包名，添加应用（Android/ios），SHA证书指纹（由研发提供），生成Jason文件后，下载Jason，给到开发
+### 输入包名，添加应用（Android/ios），SHA证书指纹（由研发提供），生成Jason文件后，下载Jason，给到开发
 ![](https://i.pinimg.com/originals/46/81/28/4681286203333a7dbdd3483565a3d330.png)
 
-## 2) Facebook-APP id
-进入Facebook开发者页面，找到APP id，给到开发
+## 2) Facebook-由PM向团团申请后，向杜静申请授权
+### 授权通过后进入Facebook开发者页面，找到APP id，给到开发
 
 ![](https://i.pinimg.com/originals/b0/8d/bc/b08dbceb762df903cfdb976ef719aabe.png)
 
-## 3) Adjust-APP token
-向汪堃申请苹果后台项目开通后，会得到APP token，APP token码需给到开发
+## 3) Adjust
+向汪堃申请苹果后台项目开通后，会得到APP token，APP token码需给到开发；
 
-## 4. google play console/ app store connect 开通
+运营还需负责打点，具体打点流程：https://docs.google.com/document/d/1evBdpkIBcwruuWi2AwWwkM_c-kgDcaf4Zxqu7i72PZs/edit#
+
+## 4. google play console/ app store connect 开通注意事项
+## 1）google play console
+## 2）APP store connect
+
