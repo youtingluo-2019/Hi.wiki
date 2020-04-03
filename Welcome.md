@@ -28,3 +28,5 @@ https://docs.google.com/spreadsheets/d/1AfZ1tIYTuIkHEXyqWmGcubidjbYYWK1at1P23ngJ
 
 ## 3) Adjust-APP token
 向汪堃申请苹果后台项目开通后，会得到APP token，APP token码需给到开发
+
+## 4. google play console/ app store connect 开通
