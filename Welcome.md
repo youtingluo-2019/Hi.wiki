@@ -1,4 +1,30 @@
 # 新项目开通流程
 ## 1.各账户平台权限申请及创建
+![](https://i.pinimg.com/originals/86/27/9a/86279a988e25ed6f2ffe6dbc559fb4b9.jpg)
+
+注意：
+
+1）Facebook需申请为开发者账号，申请网址：https://business.facebook.com/
+
+2）邮件内容包括所在产品名称，所需平台（Android/ios），以及所需权限平台
+
+3）发邮件给相关干系人的同时抄送杨霄以及PM
+
 ## 2.运营需准备的产品内容
+![](https://i.pinimg.com/originals/03/46/17/03461728e4d7733f5b89672234cd9f8a.jpg)
+https://docs.google.com/spreadsheets/d/1AfZ1tIYTuIkHEXyqWmGcubidjbYYWK1at1P23ngJyu0/edit#gid=0
+
 ## 3.运营需配合研发完成
+## 1) Firebase - Jason文件
+### 开通firebase后，点击项目设置
+![](https://i.pinimg.com/originals/64/0a/30/640a3029ea610c94b8db9d13d926821b.jpg)
+输入包名，添加应用（Android/ios），SHA证书指纹（由研发提供），生成Jason文件后，下载Jason，给到开发
+![](https://i.pinimg.com/originals/46/81/28/4681286203333a7dbdd3483565a3d330.png)
+
+## 2) Facebook-APP id
+进入Facebook开发者页面，找到APP id，给到开发
+
+![](https://i.pinimg.com/originals/b0/8d/bc/b08dbceb762df903cfdb976ef719aabe.png)
+
+## 3) Adjust-APP token
+向汪堃申请苹果后台项目开通后，会得到APP token，APP token码需给到开发
