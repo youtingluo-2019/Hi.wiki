@@ -14,6 +14,8 @@
 ![](https://i.pinimg.com/originals/03/46/17/03461728e4d7733f5b89672234cd9f8a.jpg)
 https://docs.google.com/spreadsheets/d/1AfZ1tIYTuIkHEXyqWmGcubidjbYYWK1at1P23ngJyu0/edit#gid=0
 
+### 注意：发布前准备好10条用户评论，发布的版本上线后评论+链接发到大群让大家帮忙评论一下
+
 ## 3.开通各分析平台流程
 ## 1) Firebase -由PM向团团申请后，向杜静申请授权
 ### 开通firebase后，点击项目设置
@@ -33,5 +35,10 @@ https://docs.google.com/spreadsheets/d/1AfZ1tIYTuIkHEXyqWmGcubidjbYYWK1at1P23ngJ
 
 ## 4. google play console/ app store connect 开通注意事项
 ## 1）google play console
-## 2）APP store connect
+项目中带有内购或者订阅项目，需把版本上传到内测渠道，并添加和好测试人员，并把测试链接发给相应的测试人员
+![](https://i.pinimg.com/originals/7f/a2/8f/7fa28fefa90d164e9ce0811b74ecca8a.png)
 
+在上传内侧渠道前，需准备好所有元数据资料（title，logo，长短描述，宣传图，置顶图）
+## 2）APP store connect
+I.长描述中要加上对订阅的描述，以及隐私政策和用户协议的链接
+II.上传版本时，若不做iad的适配，就不要上传iPad的宣传图
