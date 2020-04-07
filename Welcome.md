@@ -41,4 +41,5 @@ https://docs.google.com/spreadsheets/d/1AfZ1tIYTuIkHEXyqWmGcubidjbYYWK1at1P23ngJ
 在上传内侧渠道前，需准备好所有元数据资料（title，logo，长短描述，宣传图，置顶图）
 ## 2）APP store connect
 I.长描述中要加上对订阅的描述，以及隐私政策和用户协议的链接
+
 II.上传版本时，若不做iad的适配，就不要上传iPad的宣传图
