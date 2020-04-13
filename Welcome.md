@@ -20,7 +20,7 @@ https://docs.google.com/spreadsheets/d/1AfZ1tIYTuIkHEXyqWmGcubidjbYYWK1at1P23ngJ
 ## 1) Firebase -由PM向团团申请后，向杜静申请授权
 ### 开通firebase后，点击项目设置
 ![](https://i.pinimg.com/originals/64/0a/30/640a3029ea610c94b8db9d13d926821b.jpg)
-### 输入包名，添加应用（Android/ios），SHA证书指纹（由研发提供），生成Jason文件后，下载Jason，给到开发
+### 输入包名，添加应用（Android/ios），SHA证书指纹（由研发提供），生成Jason/plist文件后，下载Jason/plist，给到开发
 ![](https://i.pinimg.com/originals/46/81/28/4681286203333a7dbdd3483565a3d330.png)
 
 ## 2) Facebook-由PM向团团申请后，向杜静申请授权
